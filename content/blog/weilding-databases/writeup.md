@@ -1,13 +1,12 @@
 ---
 title: Weilding Databases
 date: '2026'
-tags:
-  - Software
+description: Software
 ---
 # Production/Large Scale Databases
-A majority of my time at BigCommerce was spent working on AWS Cloud Infrastructure & Automation. The projects I worked on aimed to do fast, large-scale data migrations from different services BigCommerce used like SalesForce to S3. Besides looking at the proposed system architecture, I also spent a lot of time looking at data. But since the data was extremely large, sometimes with 1M+ fields, I usually looked at data schemas and headers, not the data itself. I learned how to ensure correctness through logging and error handling, instead of eye test and visualizations.
+A majority of my time working as an intern at BigCommerce was spent working on AWS Cloud infrastructure & automation. The projects I worked on aimed to do fast, large-scale data migrations from different services BigCommerce used like SalesForce to S3. Besides looking at the proposed system architecture, I also spent a lot of time looking at data. But since the data was extremely large, sometimes with 1M+ fields, I usually looked at data schemas and headers, not the data itself. I learned how to ensure correctness through logging and error handling, instead of eye test on raw data and visualizations. This was a big mental change for me because I learned to find things based on qualities and stats instead of titles and descriptions. For example, after the internship I started using the terminal more for file management. I found the tools like grep and vim to be much more efficient for deciphering larger projects.
 
-Another experience I had working with large scale data was when I did computer vision research at the ECODE Lab. There, we primarily used the ImageNet dataset for out experiments, which contains 1 million training images. I learned similarly lessons to the ones I learned at BigCommerce, like logging with tdqm and error handling in SLURM, but also on how to use visualizations. This included traditional graphs made with matplotlib as well as more abstract visualizations like t-SNE graphs. 
+Another experience I had working with large scale data was when I did computer vision research at the ECODE Lab. There, we primarily used the ImageNet dataset for our experiments, which contains 1 million training images. I learned similarly lessons to the ones I learned at BigCommerce, like logging with tdqm and error handling in SLURM, but also on how to use visualizations. This included traditional graphs made with matplotlib as well as more abstract visualizations like t-SNE graphs. 
 
 # Middle Sized Databases
 

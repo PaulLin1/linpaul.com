@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
-import Image from "next/image";
-import { useState } from "react";
+import Image from 'next/image';
+import { useState } from 'react';
 
 export interface CarouselImage {
   src: string;
@@ -14,8 +14,7 @@ export default function ImageCarousel({ images }: { images: CarouselImage[] }) {
   if (images.length === 0) return null;
 
   const image = images[index];
-  const step = (delta: number) =>
-    setIndex((index + delta + images.length) % images.length);
+  const step = (delta: number) => setIndex((index + delta + images.length) % images.length);
 
   return (
     <div className="flex flex-col gap-2">
@@ -24,7 +23,7 @@ export default function ImageCarousel({ images }: { images: CarouselImage[] }) {
       <div className="relative aspect-[3/4] w-full">
         <Image
           src={image.src}
-          alt={image.caption ?? ""}
+          alt={image.caption ?? ''}
           fill
           sizes="(max-width: 768px) 100vw, 40vw"
           className="object-contain"

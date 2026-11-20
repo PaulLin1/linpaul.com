@@ -1,8 +1,7 @@
 ---
 title: Loaded
-date: 10-26-2026
-tags:
-  - Music
+date: '2026-10-26'
+description: Music
 images:
   - src: loaded-1.png
 ---

@@ -1,9 +1,7 @@
 ---
 title: Coffee Equipment
 date: '2026'
-tags:
-  - Coffee
-  - Photography
+description: 'Coffee, Photography'
 images:
   - src: coffee-equipment-1.jpg
     caption: KINGrinder P1

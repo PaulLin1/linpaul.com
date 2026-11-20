@@ -1,11 +1,7 @@
 ---
 title: SwiftSnapCarousel
 date: '2026'
-tags:
-  - Design
-  - App
-languages:
-  - Swift
+description: 'Design, App · Swift'
 images:
   - src: swift-snap-carousel-1.gif
     caption: GIF Demo

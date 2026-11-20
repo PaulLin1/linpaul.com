@@ -1,8 +1,7 @@
 ---
 title: Give Up and Transatlanticism
-date: 09-06-2026
-tags:
-  - Music
+date: '2026-09-06'
+description: Music
 ---
 Before watching Twin Peaks, and even before visiting Mount Rainier and Pike Place Market in Seattle, I knew there was mythology in the Pacific Northwest. Maybe it was because Starbucks felt different from every other coffee shop I went to. Or maybe it was the CLYW edits set in forests soundtracked with lo-fi beats. Maybe it was the hipster movement that somehow pervaded my city in Metro Detroit.
 

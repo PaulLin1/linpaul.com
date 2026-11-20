@@ -1,8 +1,7 @@
 ---
 title: ECODE Lab
 date: '2025'
-tags:
-  - Research Assistant
+description: Research Assistant
 ---
 Starting in 2025 and continuing through 2026, I worked as a research assistant in the ECODE Lab, contributing to ongoing projects at the intersection of evolutionary computation and AI interpretability. I first found out about the lab after taking the graduate algorithm design course taught by the principal investigator of the lab. I talked with her and was able to connect with a PhD student who I shared similar interests with. We were both interested in Jeff Clune's work and the promise of evolutionary computation being a major part of AI development. Although his projects weren't directly related, it was enough for me to get interested in the work and join the lab.
 

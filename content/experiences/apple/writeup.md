@@ -1,8 +1,7 @@
 ---
 title: Apple
 date: '2026'
-tags:
-  - Software Developer (Senior Capstone)
+description: Software Developer (Senior Capstone)
 ---
 For my computer science senior capstone project sponsored by Apple, my team made an app in Swift to help people set up Mac clusters for machine learning. A cluster is a group of computers (for this use case only Macs) that combine their computing power to do a task like AI training. Before the creation of our project, the process of setting up a cluster was tedious, needing 2 separate command line scripts that had little debugging information if something went wrong. Our project aimed to provide a polished UI, following Apple's aesthetic, that also provided information to help users.
 

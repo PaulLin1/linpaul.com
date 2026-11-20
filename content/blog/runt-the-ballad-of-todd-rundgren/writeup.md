@@ -1,8 +1,7 @@
 ---
 title: Runt. The Ballad of Todd Rundgren
-date: 09-15-2025
-tags:
-  - Music
+date: '2025-09-15'
+description: Music
 images:
   - src: runt-the-ballad-of-todd-rundgren-1.png
 ---

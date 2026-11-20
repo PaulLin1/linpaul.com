@@ -1,8 +1,7 @@
 ---
 title: Everybody’s Gotta Learn Sometimes
-date: 03-30-2026
-tags:
-  - Music
+date: '2026-03-30'
+description: Music
 images:
   - src: everybodys-gotta-learn-sometimes-1.png
 ---

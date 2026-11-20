@@ -1,9 +1,7 @@
 ---
 title: Collar Case Study
-date: 07-09-2026
-tags:
-  - Fashion
-  - Photography
+date: '2026-07-09'
+description: 'Fashion, Photography'
 images:
   - src: collar-1.webp
     caption: 'Levi''s Flannel, L.L.Bean Sweater'

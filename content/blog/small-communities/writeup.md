@@ -1,8 +1,7 @@
 ---
 title: Small Communities
-date: 09-17-2026
-tags:
-  - Random
+date: '2026-09-17'
+description: Random
 images:
   - src: small-communities-1.png
 ---

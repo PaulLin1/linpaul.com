@@ -1,8 +1,7 @@
 ---
 title: Building a To Do List
 date: '2026'
-tags:
-  - Software
+description: Software
 ---
 I started to get obsessed over my to -do in the summer of 2026. Looking back at it, rightfully so. I was operating with a kitchen-sink monolith of various notes in Apple Notes and tasks, birthdays, and random stuff in Google Suite applications. This hectic approach led me to search for a way to consildate my to do and productivity applications.
 

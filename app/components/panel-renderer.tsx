@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Panel, Group, Separator, useGroupRef } from "react-resizable-panels";
 import NavBar from "@/app/components/navbar";
 
-const WRITEUP = /^\/(blog|portfolio|experiences)\/[^/]+/;
+const WRITEUP = /^\/(silk|blog|portfolio|experiences)\/[^/]+/;
 export default function PanelLayout({
   children,
   right,

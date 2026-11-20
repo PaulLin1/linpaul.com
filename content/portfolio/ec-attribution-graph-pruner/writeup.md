@@ -1,12 +1,7 @@
 ---
 title: EC Attribution Graph Pruner
 date: '2025'
-tags:
-  - Research
-  - AI
-languages:
-  - Python
-  - PyTorch
+description: 'Research, AI · Python, PyTorch'
 images:
   - src: ec-attribution-graph-pruner-1.png
     caption: Pruned attribution graph

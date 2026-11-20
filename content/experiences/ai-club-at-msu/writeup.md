@@ -1,8 +1,7 @@
 ---
 title: AI Club @ MSU
-date: 2024 - 2025
-tags:
-  - E-Board Member
+date: '2024'
+description: E-Board Member
 ---
 I joined the AI Club at Michigan State University as the secretary for the executive board in 2024. At the time, I had little experience in AI and was elected solely based on leadership skills. During the first couple of months I served as a secretary, I redesigned the club's member database pipeline using Zapier and Notion. I engineered a solution for maintaining the information of our 1000+ members, helping reduce membership churn. This database allowed us to reach out to members who were showing up less, and helped us keep an eye out for potential e-board members and more. The database was structured like a relational database with automationations and filtering like SQL.
 

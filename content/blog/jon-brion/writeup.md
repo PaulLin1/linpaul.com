@@ -1,8 +1,7 @@
 ---
 title: Jon Brion
-date: 09-20-2025
-tags:
-  - Music
+date: '2025-09-20'
+description: Music
 images:
   - src: jon-brion-1.png
 ---

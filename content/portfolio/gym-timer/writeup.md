@@ -1,12 +1,7 @@
 ---
 title: Gym Timer
 date: '2026'
-tags:
-  - App
-  - Design
-languages:
-  - React Native
-  - TypeScript
+description: 'App, Design · React Native, TypeScript'
 images:
   - src: gym-timer-1.png
     caption: Bauhaus/De Stijl
@@ -41,4 +36,4 @@ Wondering about digital ui and how it differs from physical objects. comparing t
 
 This was a fun weekend project that also helped me learn a bit of React Native. I currently use the app everyday when I hit the boxing bag. I usually have it set for 3 minutes on and 1 minute rest for 5 rounds.
 
-I do not plan on releasing this to the App Store as the background timer is a bit crude. But if you want to use it, the code can be found on my GitHub.
+I do not plan on releasing this to the App Store as there are numerous other apps like that and I do not want to pay the $99 fee. But if you want to use it, the code can be found on my GitHub.

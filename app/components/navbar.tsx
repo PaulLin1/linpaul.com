@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from 'next/link';
 
 export default function NavBar() {
   return (
@@ -31,6 +31,11 @@ export default function NavBar() {
         <li>
           <Link className="no-underline" href="/about">
             About
+          </Link>
+        </li>
+        <li>
+          <Link className="no-underline" href="/silk">
+            Silk
           </Link>
         </li>
       </ul>

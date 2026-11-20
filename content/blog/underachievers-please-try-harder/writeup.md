@@ -1,8 +1,7 @@
 ---
 title: Underachievers Please Try Harder
-date: 09-14-2025
-tags:
-  - Music
+date: '2025-09-14'
+description: Music
 images:
   - src: underachievers-please-try-harder-1.png
 ---
