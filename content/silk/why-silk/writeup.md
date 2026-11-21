@@ -2,7 +2,7 @@
 title: Why Silk
 date: ''
 description: ''
-index: 5
+index: 6
 ---
 I want to join Silk because I believe it has the credibility to scale as a comapny in the future.
 

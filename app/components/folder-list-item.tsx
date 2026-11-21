@@ -4,23 +4,28 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Project } from './folder-list';
+import { sub } from 'motion/react-client';
 
 export function FolderRow({
   href,
   title,
   description,
   date,
+  numItems,
   onClick,
 }: {
   href: string;
   title: React.ReactNode;
   description?: string;
   date?: string;
+  numItems?: number;
   onClick?: React.MouseEventHandler<HTMLAnchorElement>;
 }) {
-  const right = [description, date].filter(Boolean);
-  const selected = usePathname() === href;
+  const numItemsString = numItems && numItems > 0 ? `${numItems} items` : undefined;
 
+  const right = [description, date, numItemsString].filter(Boolean);
+
+  const selected = usePathname() === href;
   return (
     <Link
       href={href}
@@ -30,12 +35,11 @@ export function FolderRow({
         selected ? 'outline-black' : 'outline-transparent'
       }`}
     >
-      {' '}
-      <div className="flex min-w-0 items-baseline gap-2">
-        <h2 className="shrink-0">{title}</h2>
-      </div>
+      {/* <div className="flex min-w-0 items-baseline gap-2"> */}
+        <h2 className="flex min-w-0 items-baseline gap-2">{title}</h2>
+      {/* </div> */}
       {right.length > 0 && (
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex items-center gap-2">
           {right.map((part, i) => (
             <span key={i} className="flex items-center gap-2">
               {i > 0 && <span>|</span>}
@@ -61,8 +65,7 @@ export default function FolderListItem({
 
   const projectHref = `${base}/${project.slug}`;
   const open =
-    pathname === projectHref ||
-    subProjects.some((s) => pathname === `${base}/${s.slug}`);
+    pathname === projectHref || subProjects.some((s) => pathname === `${base}/${s.slug}`);
 
   return (
     <li>
@@ -71,6 +74,7 @@ export default function FolderListItem({
         title={project.title}
         description={project.description}
         date={project.date.slice(0, 4)}
+        numItems={subProjects.length}
       />
 
       {open && subProjects.length > 0 && (

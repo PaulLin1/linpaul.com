@@ -1,5 +1,5 @@
 ---
-title: 'Advertising, Subway Magazine Spread'
+title: Subway Magazine Spread
 date: ''
 description: ''
 index: 2

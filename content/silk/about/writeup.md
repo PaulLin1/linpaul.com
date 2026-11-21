@@ -6,8 +6,12 @@ index: 1
 ---
 Hello Silk Team,
 
-My name is Paul Lin and this is my portfolio that I catered to Silk. I made this to introduce myself and to apply to work at Silk as a software engineer. This past summer, I reached out to Zane and we discussed meeting online to talk about opportunities. Unfortunately, Silk was not hiring at the time to focus on the upcoming launch. I know the team is still working on that right now, but I am hoping to keep my foot in the door if anything opens up.
+I’m Paul Lin, a software engineer graduating from Michigan State University in mid-December. This summer I talked with Zane about working at Silk. The timing didn’t work with the launch, so I built this portfolio to show what I could bring when an opportunity opens up.
 
-I believe I will be a good fit for the Silk team because I am excited about the future of tools for creativity. Silk has stood out to me because of its commitment to originality and functionality, like using Wikipedia articles for "things" instead of relying on AI-generated information, but at the same time integrating AI tools like magic search. I find this balance of AI use unique to Silk and I want to work with a team that is excited about how new technology can be used, but also cautious about how it aligns with company values.
+What excites me about Silk is that it tries to improve human curation, not replace it. For example, “things” descriptions come from Wikipedia articles instead of AI-generated text, but magic search auto-tags items to make them easier to find. That balance of embracing new technology while being thoughtful about how it's used is why I go to Silk for inspiration, and why I want to work there.
 
-This portfolio was made specifically for Silk and acts as a cover letter as well. I highlighted my experiences that I believe are most related to this role and also included case studies of parts of the company. If you want more information about me, my full portfolio is also on this site. Thank you for taking the time to read this.
+Over the past year, I’ve worked on projects that directly connect to what Silk is building. I co-authored a research paper on fooling image recognition models, which taught me how these models work and where they fail. That is useful for a feature like magic search, which depends on tagging images accurately. For my senior capstone, I worked with a team at Apple to design a macOS app, where I learned to build products under the design language of an opinionated company. Working within those constraints taught me to make something feel unique without relying on gimmicks.
+
+The rest of this portfolio is work made specifically for Silk. If you want to know more about me, my full portfolio is also on this site.
+
+Thank you for taking the time to read this!
