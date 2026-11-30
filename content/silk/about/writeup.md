@@ -12,7 +12,7 @@ Hello Silk Team,
 
 I’m Paul Lin, a software engineer graduating from Michigan State University in mid-December. This summer I talked with Zane about working at Silk, but the timing didn’t work with the launch. Since then, I've been learning Silk's tech stack, studying its design language, and building this portfolio.
 
-I have been following Silk for about a year and what draws me to wanting to work here is its balance of being a technology/tools company that puts users first. I got into more detail on the Why Silk page.
+I have been following Silk for about a year and what draws me to wanting to work there is how it balances being a technology/tools company and a social media platform. I go into more detail on the Why Silk page.
 ## My Experience
 Over the past year, I’ve worked on projects that directly connect to what Silk is building.
 
@@ -25,10 +25,10 @@ I also have experience building systems that scale. At BigCommerce, I worked on 
 ## What's in the Portfolio
 This portfolio contains case studies, redesigns, and more that showcase how my abilities would apply at Silk. If you want to know more about me, my full portfolio, containing past experiences and projects, is also on this site.
 
-I know the team is focused on launch. I'm available starting in January, and if a full-time role isn't open yet, I'd be glad to start on a contract or project basis. A few things I could take on:
- - **Tuning magic search:** building upon the current search features and performing A/B testing.
+I know the team is focused on launch. I'm available starting in January, and if a full-time role isn't open yet, I'd be glad to start on a contract or project basis. A few things I could work on are:
+ - **Tuning Magic Search:** building upon the current search features and performing A/B testing.
  - **Silk Browser Extension**: developing browser extensions for users to easily share content onto Silk.
- - **The card panel and web redesigns:** bringing the case studies in this portfolio into production
- - **Brand and content:** promo pieces, merch, or the System Preferences idea
+ - **The Card Panel and Web Redesigns:** bringing the case studies in this portfolio into production
+ - **Brand and Content:** promo pieces, merch, or the System Preferences idea
 
 Thank you for reading. You can reach me at [linp40182@gmail.com](mailto:linp40182@gmail.com).

@@ -15,7 +15,7 @@ Once you're on a web's page, it still doesn't feel distinct. Webs are one of Sil
 Using webs, I noticed four issues:
 1. **Webs don't stand out in the feed.** A web shows three thumbnail images and a title, but next to videos and links it's easy to miss that it's a collection and not a single piece.
 2. **The web page has no styling of its own.** The profile header uses shapes, color, and font size to give the page a clear identity. The web page shows similar information, but without any of that styling.
-3. **Controls are in different places than on a profile.** Webs and profiles show the same kinds of things (info, Follow, Threads, a feed), but arrange them differently. Threads are top right on a web and bottom right on a profile, so you have to find them again each time you switch.
+3. **Controls are in different places than on a Blog.** Webs and profiles show the same kinds of things (info, Follow, Threads, a feed), but arrange them differently. Threads are top right on a web and bottom right on a profile, so you have to find them again each time you switch.
 4. **It's unclear why webs have both Connect and Follow.** On media you can only Connect, and on a profile you can only Follow. Webs are the only place with both, without explaining when to use one or the other.
 ## My Redesign of the Web Thumbnail Page
 > [!carousel]

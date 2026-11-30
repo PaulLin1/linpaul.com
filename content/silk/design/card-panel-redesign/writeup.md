@@ -4,7 +4,7 @@ date: ''
 description: ''
 index: 2
 tagline: Cleaning up the panel so media comes first
-tools: 'Figma, React, Framer Motion'
+tools: 'Figma, React'
 ---
 ![](Group%209%201.png "full")
 ## The Problem with the Current Card Panel
@@ -21,9 +21,9 @@ However, using it I noticed 3 issues:
 ## My Redesign of the Card Panel
 ![Original (Top), Redesign (Bottom)](Group%205.png)
 In my minimal redesign of the panel, I focused on giving each element its own space that signifies its purpose and doesn't change depending on the content.
-1. **More room for the media.** Now the content information is closer to the bottom of the screen, no matter the content size. Content that is smaller is scaled up take more space. Across the same 10 examples I tested, now each of them increase to 2.56 times the area of their feed thumbnail.
+1. **More room for media.** Now the content information is closer to the bottom of the screen, no matter the content size. Content that is smaller is scaled up take more space. Across the same 10 examples I tested, now each of them increase to 2.56 times the area of their feed thumbnail.
 2. **Panel indication with a border.** By adding a border around the panel content, the user is better able to distinguish between it and the main feed. This border also helps show that the panel is a separate entity, one that can be expanded and collapsed.
-3. **Fixed actions.** The actions sit at the bottom of the panel and stay in the same place for every piece of media no matter the size.
+3. **Fixed actions buttons.** The actions sit at the bottom of the panel and stay in the same place for every piece of media no matter the size.
 
 I also made two smaller refinements:
 1. **Grouping by spacing.** The panel has three groups: the media, its details and actions, and the related tabs. Each group is slightly separated, making the panel look less cluttered.
