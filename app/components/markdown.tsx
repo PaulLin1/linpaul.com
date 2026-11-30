@@ -43,9 +43,15 @@ export default async function Writeup({ directory, slug, caseStudy }: WriteupPro
 
   const { data, content } = matter(file);
 
+  // Silk writeups render lists as plain text: no bullets, numbers or indent.
+  const listReset =
+    section === "silk"
+      ? " prose-ul:list-none prose-ol:list-none prose-ul:pl-0 prose-ol:pl-0 prose-li:pl-0 prose-li:my-0"
+      : "";
+
   return (
     <div className="flex min-h-0 flex-1 flex-row items-stretch gap-8 overflow-hidden">
-      <article className="scroll-smooth prose prose-neutral min-h-0 min-w-0 flex-1 max-w-none overflow-y-auto pb-10 text-black font-['Helvetica',Arial,sans-serif] prose-headings:text-black prose-h1:mt-8 prose-h2:mt-7 prose-h2:mb-3 prose-h3:mt-5 prose-h3:mb-2 prose-h4:mt-4 prose-h4:mb-2 prose-p:text-black prose-strong:text-black prose-a:text-black [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <article className={`scroll-smooth prose prose-neutral min-h-0 min-w-0 flex-1 max-w-none overflow-y-auto pb-10 text-black font-['Helvetica',Arial,sans-serif] prose-headings:text-black prose-h1:mt-8 prose-h2:mt-7 prose-h2:mb-3 prose-h3:mt-5 prose-h3:mb-2 prose-h4:mt-4 prose-h4:mb-2 prose-p:text-black prose-strong:text-black prose-a:text-black [scrollbar-width:none] [&::-webkit-scrollbar]:hidden${listReset}`}>
         <CaseStudyHeader data={data} readTime={caseStudy ? readTime(content) : undefined} />
 
         <ReactMarkdown
