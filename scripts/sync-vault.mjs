@@ -20,7 +20,8 @@ async function walk(dir) {
 const files = await walk(VAULT);
 const findFile = (name) => files.find((f) => path.basename(f) === path.basename(name));
 
-const text = (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : v == null ? "" : String(v));
+const text = (v) =>
+  v instanceof Date ? v.toISOString().slice(0, 10) : v == null ? "" : Array.isArray(v) ? v.join(", ") : String(v);
 
 // Clear old output.
 for (const site of SECTIONS) {
@@ -36,32 +37,43 @@ for (const file of files.filter((f) => f.endsWith(".md"))) {
   const site = text(data.site);
   const slug = text(data.slug) || path.basename(file, ".md").toLowerCase().replace(/\W+/g, "-");
 
-  // Pull images out of the body: ![[file.png|caption]] and ![caption](file.png)
+  // Images stay where they are in the note (wiki embeds become ![caption](file));
+  // each one is collected so its file gets copied. Group images in a
+  // `> [!carousel]` callout to show them as a carousel.
+  // Size: `![[img.png|full|Caption]]` or `![Caption](img.png "full")` → full width
+  // (default is half width with text wrapping).
   const images = [];
   let body = content
-    .replace(/!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g, (m, src, caption) => {
-      if (!IMAGE.test(src)) return m;
-      images.push({ src, caption });
-      return "";
-    })
-    .replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, caption, src) => {
-      if (!IMAGE.test(src) || src.includes("://")) return m;
-      images.push({ src: decodeURIComponent(src), caption });
-      return "";
-    })
+    .replace(
+      /!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]|!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)/g,
+      (m, wikiSrc, wikiRest, mdCaption, mdSrc, mdTitle) => {
+        const src = wikiSrc ?? decodeURIComponent(mdSrc);
+        if (!IMAGE.test(src) || src.includes("://")) return m;
+        let caption = (wikiSrc ? wikiRest : mdCaption) ?? "";
+        let full = mdTitle?.trim().toLowerCase() === "full";
+        const parts = caption.split("|");
+        if (parts[0].trim().toLowerCase() === "full") {
+          full = true;
+          caption = parts.slice(1).join("|").trim();
+        }
+        images.push({ src, caption });
+        return `![${caption}](${encodeURI(path.basename(src))}${full ? ' "full"' : ""})`;
+      },
+    )
     .replace(/\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g, (_, target, alias) => alias ?? target) // plain [[links]]
     .replace(/\n{3,}/g, "\n\n")
     .trim();
 
-  // Only title, date, description and index go to the site.
+  // Only these fields go to the site.
+  const optional = Object.fromEntries(
+    ["tagline", "tools", "demo"].filter((k) => data[k]).map((k) => [k, text(data[k])]),
+  );
   const frontmatter = {
     title: text(data.title),
     date: text(data.date),
     description: text(data.description),
     ...(data.index != null && data.index !== "" && { index: Number(data.index) }),
-    ...(images.length && {
-      images: images.map((i) => ({ src: path.basename(i.src), ...(i.caption && { caption: i.caption }) })),
-    }),
+    ...optional,
   };
 
   const contentDir = path.join(REPO, "content", site, slug);

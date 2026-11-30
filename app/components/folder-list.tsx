@@ -8,6 +8,7 @@ export interface Project {
   title: string;
   date: string; // "YYYY-MM-DD" or "YYYY"
   description: string;
+  tagline?: string;
   index?: number;
   subProjects: Project[];
 }
@@ -33,6 +34,7 @@ async function readProjects(dir: string, prefix = ''): Promise<Project[]> {
       title: data.title,
       date: String(data.date ?? ''),
       description: String(data.description ?? ''),
+      ...(data.tagline && { tagline: String(data.tagline) }),
       index: data.index,
       subProjects: await readProjects(folderPath, `${slug}/`),
     });
@@ -44,7 +46,7 @@ async function readProjects(dir: string, prefix = ''): Promise<Project[]> {
   );
 }
 
-async function fetchProjects(section: string) {
+export async function fetchProjects(section: string) {
   'use cache';
   // Statically scope the path to content/ so the build doesn't trace the whole project.
   return readProjects(path.join(process.cwd(), 'content', section));

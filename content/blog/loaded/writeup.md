@@ -2,8 +2,6 @@
 title: Loaded
 date: '2026-10-26'
 description: Music
-images:
-  - src: loaded-1.png
 ---
 *When we wandered the cartoon streets of nowhere, you held me up and walked me home. Your youthful nature said, “Let’s call each other rockstars.” You said, “I’ll be what you want me to be. Call me what you want, call me Swiss Army Man.”*
 

@@ -2,8 +2,6 @@
 title: Jon Brion
 date: '2025-09-20'
 description: Music
-images:
-  - src: jon-brion-1.png
 ---
 Most people are never formally introduced to Jon Brion's music. Despite scoring award-winning movies that boast strong cult followings and producing for charting artists across four decades, his name is often only found by those who wait for the credits or read the back of the CD cover. Luckily, I am one of those people.
 

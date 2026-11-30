@@ -5,13 +5,30 @@ description: ''
 index: 1
 ---
 Hello Silk Team,
+> [!carousel]
+> ![SwiftSnapCarousel](swift-snap-carousel-1.gif)
+> ![STROKE: Simple Sparse Structural Occlusions for Black-Box Adversarial Attacks](Screenshot%202026-11-26%20at%2011.04.17%20PM.png)
+> ![BigCommerce Logo](bigcommerce_3759.1920.jpg%201.webp)
 
-I’m Paul Lin, a software engineer graduating from Michigan State University in mid-December. This summer I talked with Zane about working at Silk. The timing didn’t work with the launch, so I built this portfolio to show what I could bring when an opportunity opens up.
+I’m Paul Lin, a software engineer graduating from Michigan State University in mid-December. This summer I talked with Zane about working at Silk, but the timing didn’t work with the launch. Since then, I've been learning Silk's tech stack, studying its design language, and building this portfolio.
 
-What excites me about Silk is that it tries to improve human curation, not replace it. For example, “things” descriptions come from Wikipedia articles instead of AI-generated text, but magic search auto-tags items to make them easier to find. That balance of embracing new technology while being thoughtful about how it's used is why I go to Silk for inspiration, and why I want to work there.
+I have been following Silk for about a year and what draws me to wanting to work here is its balance of being a technology/tools company that puts users first. I got into more detail on the Why Silk page.
+## My Experience
+Over the past year, I’ve worked on projects that directly connect to what Silk is building.
 
-Over the past year, I’ve worked on projects that directly connect to what Silk is building. I co-authored a research paper on fooling image recognition models, which taught me how these models work and where they fail. That is useful for a feature like magic search, which depends on tagging images accurately. For my senior capstone, I worked with a team at Apple to design a macOS app, where I learned to build products under the design language of an opinionated company. Working within those constraints taught me to make something feel unique without relying on gimmicks.
+For my senior capstone, I worked with a team at Apple to design a macOS app, where I learned to build products under the strict design language of an opinionated company. Working within those constraints taught me how to make something feel unique without relying on gimmicks. 
 
-The rest of this portfolio is work made specifically for Silk. If you want to know more about me, my full portfolio is also on this site.
+This past spring, I co-authored a research paper on fooling image recognition models, which taught me how these models work and where they fail. This experience would be useful for a feature like magic search, which depends on tagging images accurately.
 
-Thank you for taking the time to read this!
+I also have experience building systems that scale. At BigCommerce, I worked on a company-wide data transformation project where I built data pipelines that interacted with various APIs and serverless SQL databases to ingest over 1M rows of data per day.
+
+## What's in the Portfolio
+This portfolio contains case studies, redesigns, and more that showcase how my abilities would apply at Silk. If you want to know more about me, my full portfolio, containing past experiences and projects, is also on this site.
+
+I know the team is focused on launch. I'm available starting in January, and if a full-time role isn't open yet, I'd be glad to start on a contract or project basis. A few things I could take on:
+ - **Tuning magic search:** building upon the current search features and performing A/B testing.
+ - **Silk Browser Extension**: developing browser extensions for users to easily share content onto Silk.
+ - **The card panel and web redesigns:** bringing the case studies in this portfolio into production
+ - **Brand and content:** promo pieces, merch, or the System Preferences idea
+
+Thank you for reading. You can reach me at [linp40182@gmail.com](mailto:linp40182@gmail.com).

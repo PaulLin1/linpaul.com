@@ -2,8 +2,6 @@
 title: Small Communities
 date: '2026-09-17'
 description: Random
-images:
-  - src: small-communities-1.png
 ---
 Before my fingers became molded to hold flat 13s, before my triceps stayed taut after a workout, before I grew immature enough to close my eyes to the things I love and listen to the things I love, I had hobbies.
 

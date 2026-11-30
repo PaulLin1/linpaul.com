@@ -2,22 +2,16 @@
 title: Gym Timer
 date: '2026'
 description: 'App, Design · React Native, TypeScript'
-images:
-  - src: gym-timer-1.png
-    caption: Bauhaus/De Stijl
-  - src: gym-timer-2.png
-    caption: campaign ltd. Reference
-  - src: gym-timer-3.png
-    caption: TITLE Classic XL Digital Gym Timer
-  - src: gym-timer-4.png
-    caption: TITLE Classic XL Digital Gym Timer Reference
 ---
-A interval timer app based off the TITLE Classic XL Digital Gym Timer and a Bauhaus/De Stijl design by campaign ltd.. 
+> [!carousel]  
+> ![](gym-timer-1.png)  
+> ![campaign ltd. Reference](gym-timer-2.png)  
+
+A interval timer app based off the TITLE Classic XL Digital Gym Timer and a design by campaign ltd.. 
 
 ## Background
 
-The functionality of this timer is really simple. The timer is a loops alternating between 'on' time and 'off' time, allowing you to train with set rest times. To edit settings, you click a mode and increase or decrease. The mode system reminded me of my old Casio watch that had allowed you to edit the time, alarms and stopwatch on a simple interface.
-
+I wanted a simple gymboss style timer I could use for interval training. I wanted the ability to have alternating on and off times. And i wanted the numbers to jump in clear increments. So i made my own
 ## Process
 
 A majority of the time building was spent on the UI. At first, I wanted to replicate the feel of the TITLE clock. I was drawn to its brutalist vintage look that was really muted. The item looked tough the way concrete looked tough, not how stainless steel or metal did.

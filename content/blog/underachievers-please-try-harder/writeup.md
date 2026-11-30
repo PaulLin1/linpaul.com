@@ -2,8 +2,6 @@
 title: Underachievers Please Try Harder
 date: '2025-09-14'
 description: Music
-images:
-  - src: underachievers-please-try-harder-1.png
 ---
 It’s difficult to pin down the perspective Tracyanne Campbell, lead songwriter of Camera Obscura, writes from in her band's sophomore album Underachievers Please Try Harder. Scott Plagenhoef of Pitchfork calls this album an “adult approach to heartbreak,” yet Tracyanne sings with a childlike innocence over sad instrumentals that do not sound mature at all. Like the band's previous album Biggest Bluest Hi-Fi, this album builds upon the twee influences of Belle and Sebastian and other indie acts in Scotland. Instrumentation is often simple: “A Sister’s Social Agony” consists of only guitar, drums, bass, and the occasional “oo” contributed by the other members. It gets even sparser on “Your Picture,” one of my personal favorites, which features only fingerpicked acoustic guitar and a soft piano that accompanies it near the end. Despite this lack of complexity, each song is full of emotion.
 

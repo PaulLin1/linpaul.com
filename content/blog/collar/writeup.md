@@ -2,24 +2,17 @@
 title: Collar Case Study
 date: '2026-07-09'
 description: 'Fashion, Photography'
-images:
-  - src: collar-1.webp
-    caption: 'Levi''s Flannel, L.L.Bean Sweater'
-  - src: collar-2.webp
-    caption: 'Uniqlo Oxford Shirt, Patagonia Fleece'
-  - src: collar-3.webp
-    caption: 'Vintage V-Neck, G-Star Sherpa Denim Jacket'
-  - src: collar-4.webp
-    caption: 'Levi''s Flannel, Ralph Lauren Bi-Swing Jacket'
-  - src: collar-5.webp
-    caption: 'Theory Sweater, Carhartt Field Jacket'
-  - src: collar-6.webp
-    caption: 'Shakawear Raglan, Levi''s Waffle Long Sleeve'
-  - src: collar-7.webp
-    caption: 'GU Tank Top, Uniqlo Zip Up Hoodie'
-  - src: collar-8.webp
-    caption: Suit
 ---
+> [!carousel]  
+> ![Levi's Flannel, L.L.Bean Sweater](collar-1.webp)  
+> ![Uniqlo Oxford Shirt, Patagonia Fleece](collar-2.webp)  
+> ![Vintage V-Neck, G-Star Sherpa Denim Jacket](collar-3.webp)  
+> ![Levi's Flannel, Ralph Lauren Bi-Swing Jacket](collar-4.webp)  
+> ![Theory Sweater, Carhartt Field Jacket](collar-5.webp)  
+> ![Shakawear Raglan, Levi's Waffle Long Sleeve](collar-6.webp)  
+> ![GU Tank Top, Uniqlo Zip Up Hoodie](collar-7.webp)  
+> ![Suit](collar-8.webp)
+
 The bust is one of the oldest forms of portrait sculpture. It includes the head, neck, shoulders, and sometimes part of the chest. Why?
 
 Well, including the head is obvious. It has the face, the features, the expression. It wouldn't be fair to call one part of the body more important than another, but if the body has a center of gravity, it is the head.

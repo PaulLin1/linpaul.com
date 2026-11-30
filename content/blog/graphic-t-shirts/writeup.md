@@ -2,9 +2,9 @@
 title: Graphic T-Shirts
 date: '2026-09-15'
 description: 'Music, Photography'
-images:
-  - src: graphic-t-shirts-1.png
 ---
+![](graphic-t-shirts-1.png)
+
 **(1, 1):** A gift from my girlfriend that she bought for me after I tried a similiar one on at a vintage clothing shop. I think it caught my eye because I was listening to Magnolia Electric Co. by Song: Ohia at the time and the design reminded me of the album cover. The shirt features an owl print with a moon cycle by Aerie Design and dates back to 1980. Printed on a Made in USA Hanes Beefy.
 
 **(2, 1):** A crest graphic t-shirt by Garni & Co. Below the crest there's text that says "STYLE OF ART" in a hieroglyphic type font. An odd detail is the tag is blank and the tag details are on the back of the shirt, making it look like you're wearing the shirt inside out. Found at a Second Street in Koenji.

@@ -2,8 +2,6 @@
 title: Everybody’s Gotta Learn Sometimes
 date: '2026-03-30'
 description: Music
-images:
-  - src: everybodys-gotta-learn-sometimes-1.png
 ---
 Beck’s 2026 Valentine’s Day release, Everybody’s Gotta Learn Sometimes, caught me off guard. I had long been a fan of the title track, a cover of The Korgis’ ’80s hit that sat alone in my Apple Music library for years, right next to the soundtrack for Eternal Sunshine of the Spotless Mind. I’d grown familiar with its imagery: Beck slouched on what seems to be a sofa, dressed in a white suit, a withering flower stuffed in the breast pocket. So when I saw the song reappear in the “new releases” tab, this time as a compilation album instead of a single, it was a pleasant surprise.
 

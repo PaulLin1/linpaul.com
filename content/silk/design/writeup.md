@@ -4,4 +4,7 @@ date: ''
 description: ''
 index: 4
 ---
-To demonstrate my UI/UX abilities, I redesigned two parts of Silk’s web app, the card page and Community tab. My goal wasn’t to overhaul them, but to make small changes that improve how they work. For each one, I walk through how it works now, what I changed, and why.
+## Made for Silk
+I applied the same restraint I learned from Apple to redesign 2 parts of Silk. Each redesign consists of small, intentional changes to improve visual clarity and make each component feel more responsive.
+- **Card Panel Redesign:** cleaning up the card panel so media comes first
+- **Webs Redesign:** giving the web interface its own identity

@@ -2,8 +2,6 @@
 title: Runt. The Ballad of Todd Rundgren
 date: '2025-09-15'
 description: Music
-images:
-  - src: runt-the-ballad-of-todd-rundgren-1.png
 ---
 Recently, I've been listening to Runt: The Ballad of Todd Rundgren after discovering his music through an interview where he discussed his work with Laura Nyro (I first became acquainted with Nyro’s work through an interview with Geordie Greep). The album features exceptional ballad highlights like “Wailing Wall”, but also rock numbers like “Bleeding.” For me, Rundgren is reminiscent of Meat Loaf but with a sweeter voice and a rounder, more polished sound. The stereo work on this album is exceptional. It’s hard to grasp that only four years separate it from the harsh left-right panning of Revolver.
 

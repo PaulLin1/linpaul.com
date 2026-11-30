@@ -13,6 +13,7 @@ export default async function RightWriteup({
     <Markdown
       directory="content/silk"
       slug={slug.map(decodeURIComponent).join("/")}
+      caseStudy
     />
   );
 }

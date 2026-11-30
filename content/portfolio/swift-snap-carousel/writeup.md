@@ -2,18 +2,14 @@
 title: SwiftSnapCarousel
 date: '2026'
 description: 'Design, App · Swift'
-images:
-  - src: swift-snap-carousel-1.gif
-    caption: GIF Demo
-  - src: swift-snap-carousel-2.png
-    caption: 1. A scrolling list
-  - src: swift-snap-carousel-3.png
-    caption: 2. Flip to reveal
-  - src: swift-snap-carousel-4.png
-    caption: 3. The expanding pill
-  - src: swift-snap-carousel-5.png
-    caption: 4. Center becomes selection
 ---
+> [!carousel]  
+> ![GIF Demo](swift-snap-carousel-1.gif)  
+> ![1. A scrolling list](swift-snap-carousel-2.png)  
+> ![2. Flip to reveal](swift-snap-carousel-3.png)  
+> ![3. The expanding pill](swift-snap-carousel-4.png)  
+> ![4. Center becomes selection](swift-snap-carousel-5.png)
+
 A snapping carousel component for SwiftUI.
 
 ## Background

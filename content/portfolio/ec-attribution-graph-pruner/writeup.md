@@ -2,10 +2,9 @@
 title: EC Attribution Graph Pruner
 date: '2025'
 description: 'Research, AI · Python, PyTorch'
-images:
-  - src: ec-attribution-graph-pruner-1.png
-    caption: Pruned attribution graph
 ---
+![Pruned attribution graph](ec-attribution-graph-pruner-1.png)
+
 An evolutionary algorithm for pruning attribution graphs in LLMs, built as the final project for CSE 848: Computational Evolution, a graduate course at Michigan State University. I worked on it with Uzair Mohammed, a friend from AI Club.
 
 ## Background
