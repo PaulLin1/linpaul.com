@@ -47,7 +47,9 @@ export default function ImageCarousel({ images }: { images: CarouselImage[] }) {
         ))}
       </div>
 
-      <div className="flex items-center justify-between gap-3 text-sm">
+      {/* pr-0.5 keeps the last button's border and focus ring clear of the
+          scroll container's edge, which clips anything flush against it. */}
+      <div className="flex items-center justify-between gap-3 pr-0.5 text-sm">
         <p className="m-0 font-['Helvetica',Arial,sans-serif] text-sm text-black">
           {image.caption}
         </p>
