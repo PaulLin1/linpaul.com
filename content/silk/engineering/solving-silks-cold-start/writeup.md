@@ -72,5 +72,5 @@ failpoint of lens. maybe confidence mtaching?
 evne though it is good it is not 100 percent
 gnns with google lens labeling
 
-lazy (i mean not exaclty lazy) but slow magic search. it waits and then sees and htne adds context to google lesn.
+lazy but slow magic search. it waits and then sees and htne adds context to google lesn.
 **Adding what only Silk knows.** Google can say what an image is. Only Silk's users can say what it goes with: which webs they put it in, what they connect it to, and what they discuss. Combining Lens's descriptions with those signals produces search that a competitor can't copy, even using the same API.
