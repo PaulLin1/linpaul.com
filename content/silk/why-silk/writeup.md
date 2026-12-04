@@ -4,7 +4,7 @@ date: ''
 description: ''
 index: 6
 ---
-There are two main things that excite me about Silk.
+There are two main things that excite me about Silk as a company.
 
 The first is how it balances being a tool for curation with being a social platform. On Instagram, I never cared about follower or like counts, but I cared a lot about who I followed because I got to see what inspired the people who inspire me. With the connect feature, Silk expands on this idea by making it easier to navigate this chain and turns your social interactions into a tool for discovery.
 

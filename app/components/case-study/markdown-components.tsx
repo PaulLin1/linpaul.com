@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import ExpandableImage from '@/app/components/expandable-image';
 import ImageCarousel from '@/app/components/image-carousel';
 import type { Components } from 'react-markdown';
 import type { Element, ElementContent, Root } from 'hast';
@@ -128,17 +128,13 @@ export function markdownComponents(imageBase: string): Components {
       const url = resolve(src);
       return (
         <span className={`${title === 'full' ? FULL : FLOAT} not-prose block`}>
-          <Image
+          <ExpandableImage
             src={url}
             alt={alt ?? ''}
-            width={0}
-            height={0}
             sizes={
               title === 'full' ? '(max-width: 768px) 100vw, 60vw' : '(max-width: 768px) 100vw, 30vw'
             }
-            className="h-auto w-full"
           />
-          {alt && <span className="mt-2 block text-sm text-neutral-500">{alt}</span>}
         </span>
       );
     },

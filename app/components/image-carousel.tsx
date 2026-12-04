@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import { useState } from 'react';
+import Lightbox from '@/app/components/lightbox';
 
 export interface CarouselImage {
   src: string;
@@ -21,9 +22,6 @@ export default function ImageCarousel({ images }: { images: CarouselImage[] }) {
   const aspect = known.length ? Math.max(...known) : 3 / 4; // 4:3 until the images load
   const step = (delta: number) => setIndex((index + delta + images.length) % images.length);
 
-  function expandImage() {
-    setIsExpanded(true);
-  }
   return (
     <div className="flex flex-col gap-2">
       {/* The box takes the shape of the tallest image, so landscape sets don't
@@ -53,102 +51,50 @@ export default function ImageCarousel({ images }: { images: CarouselImage[] }) {
         <p className="m-0 font-['Helvetica',Arial,sans-serif] text-sm text-black">
           {image.caption}
         </p>
-        {images.length > 1 && (
-          <div className="flex shrink-0 items-center gap-3 font-['Helvetica',Arial,sans-serif] text-black">
-            <button
-              onClick={expandImage}
-              type="button"
-              aria-label="Expand"
-              className="flex h-9 w-9 items-center justify-center border-0 bg-white text-lg text-black shadow-none transition-colors duration-200 hover:bg-black hover:text-white focus:outline-none focus-visible:outline-none"
-            >
-              &#x26F6;
-            </button>
-
-            <button
-              type="button"
-              onClick={() => step(-1)}
-              aria-label="Previous image"
-              className="flex h-9 w-9 items-center justify-center border border-black bg-white text-lg text-black transition-colors duration-200 hover:bg-black hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black"
-            >
-              &#8592;
-            </button>
-
-            <span className="min-w-[3rem] text-center text-xs tracking-widest tabular-nums">
-              {index + 1} / {images.length}
-            </span>
-
-            <button
-              type="button"
-              onClick={() => step(1)}
-              aria-label="Next image"
-              className="flex h-9 w-9 items-center justify-center border border-black bg-white text-lg text-black transition-colors duration-200 hover:bg-black hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black"
-            >
-              &#8594;
-            </button>
-          </div>
-        )}
-      </div>
-      {isExpanded && (
-        <div
-          className="fixed inset-0 z-50 flex flex-col gap-2 bg-black/60 p-8"
-          onClick={() => setIsExpanded(false)}
-        >
-          <div className="relative min-h-0 w-full flex-1">
-            <Image
-              src={image.src}
-              alt={image.caption ?? ''}
-              fill
-              sizes="100vw"
-              className="object-contain"
-            />
-          </div>
-
-          <div
-            className="flex items-center justify-between gap-3 text-sm"
-            onClick={(e) => e.stopPropagation()}
+        <div className="flex shrink-0 items-center gap-3 font-['Helvetica',Arial,sans-serif] text-black">
+          <button
+            onClick={() => setIsExpanded(true)}
+            type="button"
+            aria-label="Expand"
+            className="flex h-9 w-9 items-center justify-center border-0 bg-white text-lg text-black shadow-none transition-colors duration-200 hover:bg-black hover:text-white focus:outline-none focus-visible:outline-none"
           >
-<div></div>
-            <div className="flex shrink-0 items-center gap-3 font-['Helvetica',Arial,sans-serif] text-white">
-                          <p className="m-0 font-['Helvetica',Arial,sans-serif] text-sm text-white">
-              {image.caption}
-            </p>
+            &#x26F6;
+          </button>
+
+          {images.length > 1 && (
+            <>
               <button
-                onClick={() => setIsExpanded(false)}
                 type="button"
-                aria-label="Close"
-                className="flex h-9 w-9 items-center justify-center border-0 bg-white text-lg text-black shadow-none transition-colors duration-200 hover:bg-black hover:text-white focus:outline-none focus-visible:outline-none"
+                onClick={() => step(-1)}
+                aria-label="Previous image"
+                className="flex h-9 w-9 items-center justify-center border border-black bg-white text-lg text-black transition-colors duration-200 hover:bg-black hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black"
               >
-                &#x2715;
+                &#8592;
               </button>
 
-              {images.length > 1 && (
-                <>
-                  <button
-                    type="button"
-                    onClick={() => step(-1)}
-                    aria-label="Previous image"
-                    className="flex h-9 w-9 items-center justify-center border border-black bg-white text-lg text-black transition-colors duration-200 hover:bg-black hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black"
-                  >
-                    &#8592;
-                  </button>
+              <span className="min-w-[3rem] text-center text-xs tracking-widest tabular-nums">
+                {index + 1} / {images.length}
+              </span>
 
-                  <span className="min-w-[3rem] text-center text-xs tracking-widest tabular-nums">
-                    {index + 1} / {images.length}
-                  </span>
-
-                  <button
-                    type="button"
-                    onClick={() => step(1)}
-                    aria-label="Next image"
-                    className="flex h-9 w-9 items-center justify-center border border-black bg-white text-lg text-black transition-colors duration-200 hover:bg-black hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black"
-                  >
-                    &#8594;
-                  </button>
-                </>
-              )}
-            </div>
-          </div>
+              <button
+                type="button"
+                onClick={() => step(1)}
+                aria-label="Next image"
+                className="flex h-9 w-9 items-center justify-center border border-black bg-white text-lg text-black transition-colors duration-200 hover:bg-black hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black"
+              >
+                &#8594;
+              </button>
+            </>
+          )}
         </div>
+      </div>
+      {isExpanded && (
+        <Lightbox
+          src={image.src}
+          caption={image.caption}
+          onClose={() => setIsExpanded(false)}
+          nav={{ index, count: images.length, step }}
+        />
       )}
     </div>
   );
