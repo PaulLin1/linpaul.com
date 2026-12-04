@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 import PanelRenderer from "./components/panel-renderer";
 
@@ -15,6 +16,7 @@ export default function RootLayout({ children, right }: LayoutProps<"/">) {
         <PanelRenderer right={right}>
           {children}
         </PanelRenderer>
+        <Analytics />
       </body>
     </html>
   );
