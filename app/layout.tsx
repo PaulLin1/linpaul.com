@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children, right }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <body className="flex h-dvh flex-row overflow-hidden font-sans pl-10 pr-10">
+      <body className="flex h-dvh flex-row overflow-hidden font-sans px-5 md:px-10">
         <PanelRenderer right={right}>
           {children}
         </PanelRenderer>

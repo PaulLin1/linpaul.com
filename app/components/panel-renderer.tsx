@@ -1,11 +1,26 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Panel, Group, Separator, useGroupRef } from "react-resizable-panels";
 import NavBar from "@/app/components/navbar";
 
 const WRITEUP = /^\/(silk|blog|portfolio|experiences)\/[^/]+/;
+
+const MOBILE = "(max-width: 767px)";
+function useIsMobile() {
+  return useSyncExternalStore(
+    (cb) => {
+      const mq = window.matchMedia(MOBILE);
+      mq.addEventListener("change", cb);
+      return () => mq.removeEventListener("change", cb);
+    },
+    () => window.matchMedia(MOBILE).matches,
+    () => false,
+  );
+}
+
 export default function PanelLayout({
   children,
   right,
@@ -43,6 +58,28 @@ export default function PanelLayout({
   useEffect(() => {
     if (!isWriteup) slideTo(100-35);
   }, [isWriteup]);
+
+  // Silk on phones: one column. The list, or the open writeup with a way back.
+  const isMobile = useIsMobile();
+  if (isMobile && /^\/silk(\/|$)/.test(pathname)) {
+    return (
+      <div className="flex h-full min-h-0 min-w-0 flex-1 flex-col">
+        <NavBar />
+        <div className="flex min-h-0 flex-1 flex-col overflow-hidden pt-6">
+          {isWriteup ? (
+            <>
+              <Link href="/silk" className="mb-4 text-sm text-neutral-500 no-underline">
+                ← Silk Portfolio
+              </Link>
+              {right}
+            </>
+          ) : (
+            children
+          )}
+        </div>
+      </div>
+    );
+  }
 
   return (
     <Group

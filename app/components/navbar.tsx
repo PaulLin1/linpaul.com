@@ -2,12 +2,12 @@ import Link from 'next/link';
 
 export default function NavBar() {
   return (
-    <div className="flex items-center justify-between">
+    <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1">
       <Link className="no-underline" href="/">
         Paul Lin
       </Link>
 
-      <ul className="flex list-none items-center gap-5">
+      <ul className="flex list-none flex-wrap items-center gap-x-5 gap-y-1 pl-0">
         <li>
           <Link className="no-underline" href="/portfolio">
             Portfolio

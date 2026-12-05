@@ -31,7 +31,7 @@ export function FolderRow({
       href={href}
       onClick={onClick}
       aria-current={selected ? 'page' : undefined}
-      className={`flex items-center justify-between gap-1 px-1 no-underline outline outline-1 -outline-offset-1 ${
+      className={`flex flex-col gap-0 px-1 py-1 md:flex-row md:items-center md:justify-between md:gap-1 md:py-0 no-underline outline outline-1 -outline-offset-1 ${
         selected ? 'outline-black' : 'outline-transparent'
       }`}
     >
@@ -39,7 +39,7 @@ export function FolderRow({
         <h2 className="flex min-w-0 items-baseline gap-2">{title}</h2>
       {/* </div> */}
       {right.length > 0 && (
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 text-sm text-neutral-500 md:text-base md:text-inherit">
           {right.map((part, i) => (
             <span key={i} className="flex items-center gap-2">
               {i > 0 && <span>|</span>}

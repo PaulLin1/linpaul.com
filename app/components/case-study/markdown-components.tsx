@@ -103,7 +103,8 @@ const PAIR_COLORS = ['#e4572e', '#2a9d8f', '#d08c00', '#7b5ea7', '#1d70b8', '#d6
 
 // Images and carousels sit on the right; the text wraps around them.
 // `full` images and carousels take the whole width instead.
-const FLOAT = 'float-right clear-right mb-4 ml-8 mt-1 w-1/2';
+// On phones everything goes full width.
+const FLOAT = 'clear-both my-6 w-full md:float-right md:clear-right md:mb-4 md:ml-8 md:mt-1 md:w-1/2';
 const FULL = 'clear-both my-8 w-full';
 
 // --- Element overrides -------------------------------------------------------
